@@ -332,7 +332,7 @@ export default function V3Landing({ }: { setVersion: (v: number) => void }) {
 
           <div className="pt-12 border-t border-slate-900 flex flex-col md:flex-row justify-between items-center gap-6">
             <p className="text-slate-600 font-bold text-[10px] uppercase tracking-[0.2em]">
-              © 2026 US Specialized All Rights Reserved.
+              © 2026 US Specialized All Rights Reserved. Website by <a href="https://isapromord.com/?ref=highland" target="_blank" rel="noopener" className="underline hover:text-white transition-colors">ISAPromoRD</a>
             </p>
             <div className="flex gap-8 text-[10px] font-black uppercase text-slate-700 tracking-widest">
               <span className="hover:text-white cursor-pointer transition-colors">Privacy Policy</span>

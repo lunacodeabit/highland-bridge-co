@@ -355,7 +355,7 @@ export function V1Landing({ }: { setVersion: (v: number) => void }) {
             <img src="/logo.jpg" alt="US Specialized" className="w-10 h-10 rounded-lg object-cover" />
             <span className="text-lg md:text-xl font-bold text-white">US Specialized</span>
           </div>
-          <p className="text-slate-500 text-xs md:text-sm">© {new Date().getFullYear()} US Specialized. All Rights Reserved.</p>
+          <p className="text-slate-500 text-xs md:text-sm">© {new Date().getFullYear()} US Specialized. All Rights Reserved. Website by <a href="https://isapromord.com/?ref=highland" target="_blank" rel="noopener" className="underline hover:text-white transition-colors">ISAPromoRD</a></p>
           <div className="flex gap-4">
             <a href="https://www.facebook.com/usspecialized" target="_blank" rel="noreferrer" className="text-slate-400 hover:text-white transition-colors">Facebook</a>
             <a href="https://www.usspecialized.com" target="_blank" rel="noreferrer" className="text-slate-400 hover:text-white transition-colors">Website</a>
